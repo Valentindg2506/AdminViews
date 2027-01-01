@@ -7,7 +7,7 @@ $ip_intruso = $_SERVER['REMOTE_ADDR'];
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ACCESO DENEGADO</title>
+    <title>ACCESO DENEGADO</title><script defer src="https://aforo.valentindg.com/a.js" data-web="dgkfhpzzpq"></script>
     <style>
         body {
             background-color: #000;

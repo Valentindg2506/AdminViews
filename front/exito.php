@@ -20,7 +20,7 @@ if (!isset($_SESSION['usuario'])) {
 <!doctype html>
 <html lang="es">
 	<head>
-		<title>AdminViews</title>
+		<title>AdminViews</title><script defer src="https://aforo.valentindg.com/a.js" data-web="dgkfhpzzpq"></script>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<link rel="icon" type="image/png" href="img/adminviews_favicon.png">

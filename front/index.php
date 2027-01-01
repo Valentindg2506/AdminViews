@@ -37,7 +37,7 @@ unset($_SESSION['datos_viejos']);
 	<link rel="stylesheet" href="style/style.css">
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 	
-	<title>AdminViews - Acceso</title>
+	<title>AdminViews - Acceso</title><script defer src="https://aforo.valentindg.com/a.js" data-web="dgkfhpzzpq"></script>
 </head>
 
 <body class="login-page">
